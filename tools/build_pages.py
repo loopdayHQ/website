@@ -435,14 +435,19 @@ def strip_tags(s):
 
 
 def faq_body():
-    parts = []
+    # Two columns: the group name stays on the left while its questions scroll on the right.
+    groups = []
     for group, qs in FAQ:
-        parts.append(f"    <h2>{group}</h2>")
-        for q, a in qs:
-            parts.append(f"    <h3>{q}</h3>\n    <p>{a}</p>")
-    return f"""  <article class="legal__body">
-{chr(10).join(parts)}
-  </article>
+        items = "\n".join(f'        <div class="faqg__item"><h3>{q}</h3><p>{a}</p></div>' for q, a in qs)
+        groups.append(f"""    <section class="faqg">
+      <h2 class="sec__title faqg__title">{group}</h2>
+      <div class="faqg__list">
+{items}
+      </div>
+    </section>""")
+    return f"""  <div class="faq-groups">
+{chr(10).join(groups)}
+  </div>
 {cta("Still deciding?", "Try Loopday free for 7 days.")}"""
 
 

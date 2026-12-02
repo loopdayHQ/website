@@ -626,6 +626,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .incl > div { gap: 14px; }
 .incl__list li { font-size: 16px; padding: 18px 0; }
 
+/* faq: group on the left, questions on the right */
+.faq-groups { display: flex; flex-direction: column; gap: clamp(56px, 7vw, 96px); }
+.faqg { display: grid; grid-template-columns: 4fr 8fr; gap: clamp(24px, 5vw, 80px); align-items: start; }
+.faqg__title { position: sticky; top: 112px; padding-top: 16px; }
+.faqg__list { border-top: 1px solid rgba(255,255,255,0.08); }
+.faqg__item { display: flex; flex-direction: column; gap: 8px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.faqg__item h3 { font-size: 17px; font-weight: 600; line-height: 1.35; letter-spacing: -0.005em; }
+.faqg__item p { font-size: 16px; line-height: 1.6; color: rgba(245,245,247,0.68); max-width: 62ch; }
+.faqg__item a { color: #f5f5f7; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(245,245,247,0.35); }
+@media (max-width: 760px) {
+  .faqg { grid-template-columns: 1fr; gap: 16px; }
+  .faqg__title { position: static; padding-top: 0; }
+}
+
 /* floating pill */
 .pill {
   position: fixed; z-index: 60; left: 50%; bottom: 20px; transform: translate(-50%, 140%);
