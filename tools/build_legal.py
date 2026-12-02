@@ -11,6 +11,8 @@ import html
 import re
 from pathlib import Path
 
+import site_parts as site  # shared nav and footer
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "content" / "legal"
 
@@ -76,11 +78,6 @@ def md_to_html(md):
 
 
 def page(slug, title, body, lede=""):
-    links = [("support", "Support"), ("privacy-policy", "Privacy"), ("terms-of-service", "Terms"), ("refund-policy", "Refunds")]
-    current = ' aria-current="page"'
-    foot = "\n    ".join(
-        f'<a href="../{s}/"{current if s == slug else ""}>{n}</a>' for s, n in links
-    )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -100,10 +97,7 @@ def page(slug, title, body, lede=""):
 </head>
 <body class="page-legal">
 
-<header class="nav">
-  <a class="nav__brand" href="../" aria-label="Loopday home">Loopday</a>
-  <a class="nav__cta" href="{STORE}">Download</a>
-</header>
+{site.nav(slug)}
 
 <main class="legal wrap">
   <header class="legal__head">
@@ -115,13 +109,7 @@ def page(slug, title, body, lede=""):
   </article>
 </main>
 
-<footer class="foot wrap">
-  <a class="foot__brand" href="../">Loopday</a>
-  <nav aria-label="Legal">
-    {foot}
-  </nav>
-  <span class="foot__legal">© 2026 Loopday Labs Private Limited</span>
-</footer>
+{site.foot(slug)}
 
 </body>
 </html>

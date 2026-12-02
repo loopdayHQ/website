@@ -30,17 +30,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=544da7d0">
+<link rel="stylesheet" href="styles.css?v=6d79e389">
 </head>
 <body>
 
 <header class="nav" id="nav">
   <a class="nav__brand" href="#top" aria-label="Loopday home">Loopday</a>
-  <nav class="nav__links" aria-label="Sections">
-    <a href="#session">How it works</a>
-    <a href="#features">Features</a>
-    <a href="#progress">Progress</a>
-    <a href="#faq">FAQ</a>
+  <nav class="nav__links" aria-label="Pages">
+    <a href="features/">Features</a>
+    <a href="pricing/">Pricing</a>
+    <a href="faq/">FAQ</a>
+    <a href="about/">About</a>
   </nav>
   <a class="nav__cta" href="https://apps.apple.com/us/app/loopday/id6754866075">Download</a>
 </header>
@@ -219,6 +219,7 @@
         </div>
       </article>
     </div>
+    <p class="more-link" data-reveal><a href="features/">See all Loopday features</a></p>
   </section>
 
   <!-- 5. Progress -->
@@ -285,6 +286,7 @@
       <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">How much does it cost?<span class="acc__icon"></span></button><div class="acc__body"><p>Free to download, with a 7-day free trial. Then $59 a year or $19 a month, or $199 once.</p></div></div>
       <div class="acc__item" data-reveal><button class="acc__head" aria-expanded="false">What happens to my data?<span class="acc__icon"></span></button><div class="acc__body"><p>You can delete your account at any time in Settings, Profile, Delete account. Our privacy policy explains what we keep and why.</p></div></div>
     </div>
+    <p class="more-link" data-reveal><a href="faq/">More questions: cancelling, refunds, Apple Health and your data</a></p>
   </section>
 
   <!-- 8. Final CTA -->
@@ -310,13 +312,14 @@
 </main>
 
 <footer class="foot wrap">
-  <span class="foot__brand">Loopday</span>
-  <nav aria-label="Legal">
-    <a href="support/">Support</a>
-    <a href="privacy-policy/">Privacy</a>
-    <a href="terms-of-service/">Terms</a>
-    <a href="refund-policy/">Refunds</a>
-  </nav>
+  <div class="foot__top">
+    <a class="foot__brand" href="#top">Loopday</a>
+    <nav class="foot__cols" aria-label="Footer">
+      <div><p class="foot__h">Product</p><a href="features/">Features</a><a href="pricing/">Pricing</a><a href="faq/">FAQ</a></div>
+      <div><p class="foot__h">Company</p><a href="about/">About</a><a href="press/">Press</a><a href="support/">Support</a></div>
+      <div><p class="foot__h">Legal</p><a href="privacy-policy/">Privacy</a><a href="terms-of-service/">Terms</a><a href="refund-policy/">Refunds</a></div>
+    </nav>
+  </div>
   <span class="foot__legal">Loopday (Loop Day) is made by Loopday Labs Private Limited. © 2026</span>
 </footer>
 
