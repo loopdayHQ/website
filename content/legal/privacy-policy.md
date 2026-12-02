@@ -1,148 +1,152 @@
-**Effective date:** 26 November 2026
+**Effective date:** November 11, 2025
 
-This Privacy Policy explains how **Loopday Labs Private Limited** (“Loopday”, “we”, “us” or “our”) collects, uses, shares and protects your personal information when you use the Loopday app for iPhone (the “App”), our website and related services. Loopday is the data controller (data fiduciary) for this information.
+This Privacy Policy explains how **Loopday Labs Private Limited** (“Loopday”, “we”, “us”, or “our”) collects, uses, discloses, and protects personal information when you use the Loopday mobile application (the “App”), our website, and related services. Loopday is the data controller for the App. By using the App or providing personal information you agree to the terms below.
 
-### In short
+Quick summary — in plain terms
 
-- Loopday builds personalized workouts. We use your information to build your training plan, adapt each session to your day and show your progress.
-- Apple Health access is optional. We only read or write the data types you allow, and we never use health data for advertising.
-- We do not sell your personal information and we do not show ads.
-- You can delete your account at any time in the App under **Settings, Profile, Delete account**.
+- We build a *consistency-first* gym workout tracker. We collect only the data necessary to operate the service: account info, workout logs, minimal device identifiers, integrations (Apple Health / Google Fit), analytics, and payment info when you buy upgrades.
+- We treat health and fitness data as **sensitive** — we never use HealthKit / Google Fit data for advertising or sell it. We request explicit permission before accessing HealthKit/Google Fit and we explain what we will do with that data.
+- We support user rights: access, correction, deletion, portability, and opt-outs required under GDPR/CCPA. We keep a record of processing activities and respond to rights requests promptly.
+- We publish this policy and the App Store / Play Console Data Safety answers and keep them aligned — what we declare in the app store forms matches what’s in this policy.
 
-## 1. Information we collect
+## 1. Data we collect (categories)
 
-### Account information
+We describe the **types** of data we may collect from you and the reason for each collection.
 
-- Your name, email address and, if you add one, a profile photo.
-- Sign-in details. You can sign in with a one-time email code, Sign in with Apple or Sign in with Google. If you use Apple or Google, we receive your name and email address (or Apple’s private relay address) from that provider. We never receive your Apple or Google password.
+**Account & identity**
 
-### Information you tell us about your training
+- Name, email, chosen username, profile photo (optional).
+- **Why:** create and secure your account, sign-in, support.
 
-- Your answers during setup and in Settings, such as your goals, training experience, the days and times you can train, where you train, the equipment you have, your preferred units and body details like height, weight, age and sex.
-- Changes you make day to day, such as adjusting today’s session time, place or effort.
+**Authentication & security**
 
-### Workout and progress data
+- Password hashes, two-factor data (if enabled), account recovery data.
+- **Why:** account security.
 
-- Your plan, the sessions you start and finish, exercises, sets, reps, weights, rest times, exercise swaps and body weight entries.
+**Workout & usage data**
 
-### Apple Health data (optional)
+- Workout logs (exercises, sets, reps, weights), templates, loop/streak status, quick-mode entries, timestamps, calendar events, and shareable summary images (if you create them).
+- **Why:** core functionality — tracking, streaks, weekly summaries.
 
-If you connect Apple Health, and only for the data types you allow on Apple’s permission screen, the App can read:
+**Health & fitness integrations (sensitive)**
 
-- Workouts, steps, walking and running distance and active energy.
-- Heart rate, resting heart rate, heart rate variability and sleep.
-- Body weight, height, date of birth and biological sex.
-- Menstrual cycle data, only if you turn on cycle-aware training.
+- Only with your explicit permission: HealthKit or Google Fit data (workout metadata, activity, step counts, heart rate, weight, other fitness metrics). We request only the data types necessary for features you enable. We will **never** access health data without your opt-in and system-level permission.
 
-The App can also save body weight entries you log in Loopday to Apple Health. Health data you allow is synced to our servers so your plan and recovery insights stay up to date, including in the background when iOS allows it.
+**Contacts & social**
 
-### Purchases
+- Optional: if you invite friends or create Pacts, we may access contact emails you explicitly provide or allow to send invites. We do not harvest your whole address book without explicit consent.
 
-- Subscriptions are bought through Apple’s App Store, and Apple processes the payment. We receive your subscription status, such as your plan, trial and renewal dates, from our subscription provider. We never receive your card or bank details.
+**Device & technical**
 
-### Support conversations
+- Device identifiers, OS version, mobile advertising IDs (if you opt into personalized features), crash reports, logs, IP address, approximate location derived from IP (only when needed for fraud prevention or localization).
+- **Why:** performance, debugging, fraud detection, analytics.
 
-- Messages you send us by email or through in-app support chat, and any details you choose to include.
+**Payments**
 
-### Device and usage information
+- We do not store full payment card data on our servers. Payment processing is handled by third-party payment processors (e.g., Apple/Google IAP or Stripe) and subject to their privacy terms. We may retain payment receipts and billing metadata for accounting and legal compliance.
 
-- Device model, iOS version, app version, language, region and time zone.
-- How you use the App, such as screens viewed and features used, and diagnostic data such as crash reports and performance logs.
-- Session replay. To find and fix problems, we may record how screens in the App are used, such as taps and screen changes. Text you type and sensitive content are masked on your device before anything is sent.
+**Communications**
 
-### Photos
+- Support emails, message history with us, notification preferences.
 
-- If you choose a profile photo, the App accesses only the photo you pick. If you save a workout summary image, the App saves it to your photo library only when you ask it to.
+## 2. Sources of data
 
-## 2. How we use your information
+- Data you provide directly (account, workouts, invites).
+- Data generated by your use of the App (logs, usage).
+- Third parties you connect (Apple Health/Google Fit, payment providers).
+- Third-party services (analytics, crash reporting) as described below.
 
-- To create your account, sign you in and keep your account secure.
-- To build and adapt your training plan, including choosing exercises, sets, reps and weights and suggesting when to add weight.
-- To run your workouts, including timers, Live Activities on your lock screen, widgets and the reminders you turn on.
-- To show your progress and, if you connect Apple Health, sleep and recovery insights.
-- To provide your subscription and any free trial.
-- To answer your support requests.
-- To understand how the App is used, fix bugs and improve features.
-- To prevent fraud and abuse, and to meet our legal obligations.
+## 3. How we use your data (purposes & legal basis)
 
-Where the law requires a legal basis, we rely on: performing our contract with you; your consent (for example, for Apple Health data and notifications); our legitimate interests in running, securing and improving Loopday; and compliance with legal obligations. Under India’s Digital Personal Data Protection Act, 2023, we process personal data on the basis of your consent or for legitimate uses the Act allows.
+We process personal data only for limited purposes necessary to provide the App and comply with legal obligations.
 
-## 3. AI coaching
+- **Provide core service** (account, save workouts, streaks, pacts). *(Contract performance / legitimate interest)*
+- **Sync integrations** (HealthKit/Google Fit) when you consent. *(Consent / contract)*
+- **Payments & billing** (fulfill purchases, refunds). *(Contract)*
+- **Analytics & product improvement** (aggregate product usage; not used to identify you unless required for support). *(Legitimate interest / consent for certain tracking)*
+- **Security & fraud prevention** (protect accounts, detect abuse). *(Legitimate interest / legal compliance)*
+- **Legal obligations** (tax, financial reporting, law enforcement requests). *(Legal compliance)*
 
-Your plan and daily adjustments are produced by Loopday’s coaching system, which uses AI models run by third-party providers. We send these providers only the information needed for each request, such as your goals, schedule, equipment, recent workouts and recovery signals, and we require them to use it only to provide their service to us. AI suggestions can be wrong. They are not medical advice.
+If you are an EU/EEA resident we will specifically rely on lawful bases required by GDPR (consent, performance of contract, legitimate interest, legal obligation). We will document lawful bases per processing activity.
 
-## 4. How we share information
+## 4. Sharing & disclosures
 
-We do not sell or rent personal information, and we do not share it for advertising. We share it only in these cases:
+We do **not** sell personal data. We share personal data only in limited cases:
 
-- **Service providers** that run parts of Loopday on our behalf, under contracts that limit how they can use your information:
-  - Amazon Web Services, for hosting, data storage and sign-in.
-  - AI model providers, for generating and adapting your plan.
-  - Sahha, for turning the Apple Health data you allow into sleep and recovery insights.
-  - RevenueCat and Superwall, for managing subscriptions, trials and subscription screens.
-  - PostHog, for product analytics and session replay.
-  - Sentry, for crash reporting and performance monitoring.
-  - Intercom, for in-app support chat and support email.
-  - Bunny.net, for delivering exercise videos.
-- **Apple and Google**, when you use Sign in with Apple, Sign in with Google, App Store purchases, push notifications or Apple Health. Their own privacy policies apply.
-- **Legal reasons**, when we must comply with the law, a court order or a lawful request from authorities, or to protect the rights and safety of our users and others.
-- **Business transfers**, if Loopday is involved in a merger, acquisition or sale of assets. We will tell you where the law requires it.
+- **Service providers / subprocessors** — e.g., hosting, analytics, crash reporting, email delivery, payment processors. We require contracts that restrict their use to providing services for Loopday.
+- **Apple & Google** — when you use in-app purchases or HealthKit/Google Fit integrations, data flows to those platforms per their rules. We follow App Store and Play Store requirements and declare our practices in the Data Safety forms.
+- **Legal requests** — to comply with lawful requests from authorities.
+- **Business transfers** — in case of a merger, sale, or asset transfer; we will notify users where required.
 
-## 5. Apple Health data
+We will **never** share HealthKit / Google Fit data for advertising or monetize it. If we ever propose a change to share sensitive data, we will publish the change and obtain explicit consent where required by law.
 
-- Access is optional and only happens after you allow it on Apple’s permission screen.
-- You can change or remove access at any time in the iPhone Settings app under **Health, Data Access & Devices, Loopday**.
-- We use Apple Health data only to provide and personalise your coaching and insights.
-- We never use Apple Health data for advertising or marketing, never sell it and never share it with data brokers.
-- If you turn off access, we stop syncing new data. You can ask us to delete Apple Health data we have already synced.
+## 5. Third-party SDKs, analytics, and advertising
 
-## 6. How long we keep information
+We use third-party tools for analytics, crash reporting, performance monitoring, and email. These vendors may process personal data on our behalf. We keep a current list of vendors and their purposes in our privacy center. You can request that list or unsubscribe from analytics tracking via in-app settings (where feasible). For Google Play distribution we will ensure the Data Safety information accurately reflects these third-party processing activities.
 
-- We keep your information while your account is active.
-- When you delete your account, we delete or anonymise your personal information, except where we must keep some of it for legal, tax, accounting or fraud-prevention reasons. Copies in backups are removed on our normal backup cycle.
-- Analytics and diagnostic data are kept for limited periods set with our providers.
+## 6. HealthKit & Google Fit — special handling
 
-## 7. Security
+- Access to HealthKit and Google Fit is **opt-in only** and uses platform consent screens. We request the minimum set of data types required by the feature you enabled. We never access health data in the background without permission, and we never use it for advertising.
+- If you disconnect an integration we will stop syncing and — subject to retention policies below — delete synced data upon request.
 
-We use administrative, technical and physical safeguards to protect your information, including encryption in transit, encryption at rest for stored data, access controls and limited staff access. No system is completely secure. If a data breach affects your personal information, we will notify you and the relevant authorities as the law requires.
+## 7. Data retention
 
-## 8. Your rights and choices
+We retain personal data only as long as necessary to provide the service, comply with legal obligations, resolve disputes, and enforce agreements. Typical retention guidelines:
 
-Depending on where you live, you may have the right to:
+- Account & workout data: retained while account active + 2 years after deletion (unless you request earlier deletion).
+- Billing & receipts: retained for required tax/accounting periods (region dependent).
+- Logs & diagnostics: retained short term (e.g., 30–90 days) unless required for an investigation.
 
-- Access the personal information we hold about you.
-- Correct information that is inaccurate. You can edit most details in the App.
-- Delete your account and personal information. You can do this in the App under **Settings, Profile, Delete account**, or by emailing us.
-- Receive a copy of your data in a portable format.
-- Withdraw consent at any time, for example by turning off Apple Health access or notifications in the iPhone Settings app. This does not affect processing that already happened.
-- Object to or restrict certain processing.
-- Nominate another person to exercise your rights if you are unable to, where Indian law allows it.
-- Complain to your local data protection authority.
+Exact retention periods will be documented in our internal Record of Processing Activities and available on request.
 
-California residents have the right to know what we collect, to delete it and to opt out of its sale. We do not sell personal information.
+## 8. Security
 
-To exercise any of these rights, email **hello@onloopday.com**. We may need to verify your identity, and we will respond within the time the law requires.
+We implement commercially reasonable administrative, physical, and technical safeguards: encryption in transit (TLS), encryption at rest for sensitive fields, access controls, regular security reviews, and least-privilege access for staff and vendors. We run periodic audits and maintain an incident response plan. No system is 100% secure; in the event of a qualifying data breach we will notify affected users and authorities as required (e.g., GDPR: within 72 hours where feasible).
 
-## 9. Children
+## 9. Your rights and choices
 
-Loopday is meant for people aged 16 and over. We do not knowingly collect personal information from anyone under 16. If you believe a child has given us personal information, contact us and we will delete it.
+Depending on your jurisdiction, you have rights including:
 
-## 10. International transfers
+- **Access**: request a copy of your personal data.
+- **Correction**: correct inaccurate data.
+- **Deletion**: delete your account and personal data (subject to retention for legal reasons).
+- **Portability**: export a machine-readable copy of your data (workouts, account metadata).
+- **Opt-out**: withdraw consent for certain processing (e.g., analytics tracking) where applicable.
+- **California consumers**: right to know categories collected, right to delete, right to opt out of sale (we do not sell data).
 
-Loopday is based in India. Our service providers may store and process information in other countries, including the United States and the European Union. Where required, we use safeguards such as standard contractual clauses to protect information transferred across borders.
+To exercise rights: email **hello@onloopday.com** (or use in-app settings). We will verify requests to prevent fraud and respond within the legal timeframes.
 
-## 11. Our website
+## 10. Children’s privacy
 
-Our website uses cookies and similar technologies that are needed for it to work, and Google Analytics to understand visits in aggregate. You can control cookies in your browser settings.
+Loopday is intended for adults. We do **not** knowingly collect personal information from children under 16 (or the applicable age in your jurisdiction). If we learn we collected such data without parental consent we will delete it promptly. If you are a parent who believes we have collected your child’s data, contact hello@onloopday.com.
 
-## 12. Changes to this policy
+## 11. International transfers
 
-We may update this policy from time to time. If we make material changes, we will tell you in the App or by email and update the effective date above.
+Loopday is headquartered in India (Loopday Labs Private Limited). Personal data may be transferred to and processed in countries outside your residence (e.g., our cloud providers). Where applicable, we rely on appropriate safeguards (standard contractual clauses, adequacy decisions) to protect transfers.
 
-## 13. Contact and grievance officer
+## 12. Cookies and similar technologies
 
-If you have questions, requests or complaints about your personal information:
+We use cookies and similar local storage for essential app/website functionality and optional analytics. You can control cookies via in-app settings and your browser.
+
+## 13. Legal bases, lawful processing & DPIAs
+
+For sensitive processing (health & fitness data), we follow privacy-by-design, keep processing minimal, and will conduct a Data Protection Impact Assessment (DPIA) if required by law. We document our lawful bases (consent, contract, legitimate interest, legal obligation) per GDPR guidance.
+
+## 14. App Store & Play Store compliance
+
+We will:
+
+- Maintain an accurate public privacy policy and keep the App Store privacy labels and Google Play Data Safety fields aligned with this policy and actual processing. Apple requires apps to disclose all data collection and purpose in App Privacy details; Play requires a Data Safety form and an in-app privacy policy link.
+- Use Apple HealthKit only after explicit system permission and explain HealthKit usage in this policy.
+
+## 15. Changes to this policy
+
+We may update this policy. If changes are material we will notify users via the App and email and post a new effective date.
+
+## 16. Contact & DPO
+
+If you have questions, requests, or complaints:
 
 - **Email:** hello@onloopday.com
-- **Data Protection and Grievance Officer:** Anubhav Girdhar
-- **Registered office:** Loopday Labs Private Limited, S 916, Rajtilak Apartment, near Panas Gam, City Light, Surat, Gujarat 395007, India
+- **Data Protection Officer:** Anubhav Girdhar
+- **Registered office:** S 916, Rajtilak appartment, near panas gam, citylight, surat, GJ, India 395007

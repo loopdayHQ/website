@@ -1,9 +1,9 @@
 """
 Build the legal and support pages from content/legal/*.md (no dependencies, Python 3 only).
 
-Each page is written to <slug>/index.html, so onloopday.com/privacy-policy, /terms-of-service, /refund-policy and
+Each page is written to <slug>/index.html, so loopdayapp.com/privacy-policy, /terms-of-service, /refund-policy and
 /support keep the exact paths the App Store listing links to. Links between pages are relative, so the pages also
-work on the GitHub Pages preview under /loopday/.
+work under any base path.
 
 Run from the site root:  python3 tools/build_legal.py   (then ./bump.sh, which also stamps these pages)
 """
@@ -26,6 +26,7 @@ STORE = "https://apps.apple.com/us/app/loopday/id6754866075"
 def inline(text):
     t = html.escape(text, quote=False)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![*\w])\*([^*\n]+?)\*(?![*\w])", r"<em>\1</em>", t)
     t = re.sub(r"\[(.+?)\]\(/([a-z-]+)\)", r'<a href="../\2/">\1</a>', t)
     t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2">\1</a>', t)
     t = t.replace(EMAIL, f'<a href="mailto:{EMAIL}">{EMAIL}</a>')
@@ -87,7 +88,7 @@ def page(slug, title, body, lede=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title} | Loopday</title>
 <meta name="description" content="{html.escape(title)} for Loopday, personalized workouts for iPhone.">
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://loopdayapp.com/{slug}/">
 <meta name="theme-color" content="#1d1e23">
 <link rel="icon" type="image/png" href="../assets/img/favicon.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -126,20 +127,13 @@ def page(slug, title, body, lede=""):
 """
 
 
-SUPPORT = f"""<section class="support-card">
+# Support copy is the wording live on Framer (Nov 2025). Framer's contact form can't run on a static site,
+# so the email address takes its place.
+SUPPORT = f"""<p>Whether you have a question, feature request, or just want to share feedback - we’d love to hear from you.</p>
+<section class="support-card">
   <p class="eyebrow">Email</p>
   <a class="support-card__email" href="mailto:{EMAIL}">{EMAIL}</a>
-  <p>Include the email address on your Loopday account so we can find it. You can also reach us through support chat in the app.</p>
 </section>
-<h2>Quick answers</h2>
-<h3>Cancel your subscription</h3>
-<p>Open the iPhone Settings app, tap <strong>your name</strong>, then <strong>Subscriptions</strong>, choose Loopday and tap <strong>Cancel Subscription</strong>. Cancel at least 24 hours before the current period ends to avoid the next charge. Deleting the app or your account does not cancel the subscription.</p>
-<h3>Ask for a refund</h3>
-<p>Apple handles payments and refunds. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, choose <strong>Request a refund</strong> and select your Loopday purchase. Our <a href="../refund-policy/">Refund Policy</a> has the details.</p>
-<h3>Delete your account</h3>
-<p>In the app, go to <strong>Settings, Profile, Delete account</strong>. Our <a href="../privacy-policy/">Privacy Policy</a> explains what happens to your data.</p>
-<h3>Apple Health access</h3>
-<p>Connecting Apple Health is optional. To change what Loopday can read, open the iPhone Settings app and go to <strong>Health, Data Access &amp; Devices, Loopday</strong>.</p>
 """
 
 
@@ -156,7 +150,7 @@ def main():
         print("wrote", out.relative_to(ROOT))
     out = ROOT / "support" / "index.html"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(page("support", "Support", SUPPORT, "Questions, feedback or a problem with your subscription? We are here to help."))
+    out.write_text(page("support", "Support", SUPPORT, "Need Help? We’re Here for You."))
     print("wrote", out.relative_to(ROOT))
 
 

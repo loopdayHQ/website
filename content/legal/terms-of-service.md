@@ -1,121 +1,98 @@
-**Effective date:** 26 November 2026
+**Effective date:** November 11, 2025
 
-These Terms of Service (“Terms”) govern your use of the Loopday app for iPhone (the “App”), our website and related services, provided by **Loopday Labs Private Limited** (“Loopday”, “we”, “us” or “our”). By downloading or using the App, you agree to these Terms. If you do not agree, do not use the App.
+These Terms of Service ("Terms") govern your access to and use of the Loopday mobile application (the "App"), services, and related websites provided by Loopday Labs Private Limited ("Loopday", "we", "us", or "our"). By downloading, accessing, or using the App or our services, you agree to be bound by these Terms. If you do not agree, do not use the App.
 
-## 1. Who can use Loopday
+## 1. Who can use the App
 
-- You must be at least 16 years old, or older if your country requires it.
-- By using the App, you confirm that you can enter into these Terms and will follow them.
+- You must be at least 16 years old (or the minimum age in your jurisdiction) to use the App. If your jurisdiction requires a higher age, you must meet that age.
+- By using the App you represent that you have the legal capacity to enter into these Terms and that you will comply with them.
 
-## 2. What Loopday provides
+## 2. The service — what Loopday provides
 
-Loopday is a personalized workout app for iPhone. The App:
+Loopday is a consistency-first gym workout tracker focusing on quick logging, weekly loops, streaks, and light accountability (Pacts). The App provides features including but not limited to:
 
-- Builds a weekly training plan around your goals, schedule, equipment and experience.
-- Adapts each session to your day, for example when you are short on time, away from your usual gym or returning after a missed day.
-- Guides your workouts with exercise videos, sets, reps, weights and rest timers, including Live Activities on your lock screen.
-- Tracks your progress, body weight and, if you connect Apple Health, sleep and recovery signals.
+- Account creation and management;
+- Workout logging, templates, and quick-mode entries;
+- Weekly Loop goals, streak tracking, and summaries;
+- Pacts (optional accountability features with invited friends);
+- Integrations with Apple Health and Google Fit (opt-in) and optional third-party analytics (as described in our Privacy Policy).
 
-We keep improving Loopday, so features may change, be added or be removed over time.
+## 3. Accounts, registration, and security
 
-## 3. Your account
+- You may be required to create an account to use certain features. You agree to provide accurate, complete, and up-to-date information.
+- You are responsible for maintaining the confidentiality of your account credentials and for all activity under your account. Immediately notify us of any unauthorized use.
+- We may suspend or terminate accounts that violate these Terms or for suspicious activity.
 
-- You can create an account with a one-time email code, Sign in with Apple or Sign in with Google.
-- Keep your sign-in details secure. You are responsible for activity under your account. Tell us straight away if you think someone else has accessed it.
-- Give us accurate information, because your plan depends on it.
-- You can delete your account at any time in the App under **Settings, Profile, Delete account**.
+## 4. Subscriptions, payments, refunds
 
-## 4. Subscriptions and free trials
+- Some features may require payment or a subscription. Payment processing is handled by third-party processors (Apple/Google IAP or Stripe).
+- Subscriptions auto-renew unless cancelled according to the platform's subscription management flow (Apple App Store or Google Play).
+- Refunds are handled according to the payment provider's policies and applicable law. Contact hello@onloopday.com for billing queries; we will assist but may be limited by platform rules.
 
-- Some features need a paid subscription. Prices and plans are shown in the App before you buy.
-- Subscriptions are sold and billed by Apple through the App Store, using the payment method on your Apple Account.
-- Subscriptions renew automatically at the end of each period unless you cancel at least 24 hours before it ends. You can manage or cancel your subscription in the iPhone Settings app under **your name, Subscriptions**. Deleting the App or your Loopday account does not cancel an App Store subscription.
-- If we offer a free trial, its length is shown before you start. Unless you cancel at least 24 hours before the trial ends, your subscription starts and you are charged.
-- Refunds are handled by Apple. See our [Refund Policy](/refund-policy).
-- We may change subscription prices. Apple will tell you in advance, and the new price applies from your next renewal.
+## 5. Health & fitness data and medical disclaimer
 
-## 5. Health and safety
+- The App may connect to Apple Health or Google Fit only with your explicit consent and system-level permission. Health and fitness data are treated as sensitive — see our Privacy Policy for details.
+- Loopday is a tracking and habit tool. It is not medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before starting or changing an exercise program, especially if you have pre-existing health conditions.
 
-- Loopday is a fitness coaching tool. It does not provide medical advice, diagnosis or treatment.
-- Talk to a qualified healthcare professional before starting a new exercise program, especially if you have a medical condition, an injury, are pregnant or have not exercised in a while.
-- Stop exercising and seek help if you feel pain, dizziness, shortness of breath or discomfort.
-- Use good form, a safe space and equipment in good condition, and only lift weights you can control. You take part in any exercise at your own risk.
+## 6. User content, sharing, and pacts
 
-## 6. AI-generated coaching
+- You retain ownership of content you create (workout logs, images, captions). By sharing or inviting others (Pacts), you grant Loopday a non-exclusive, worldwide license to store, display, and transmit that content as needed to provide the service.
+- You are responsible for content you share. Do not upload content that violates others' privacy or intellectual property rights.
+- Pacts and shared summaries are visible to invited participants. Respect other users' privacy and obtain consent before posting personally identifying information.
 
-- Your plan, session adjustments and suggestions are generated with the help of AI. They are based on the information you give us and may not always be right for you.
-- Use your own judgement. If a suggestion feels wrong, unsafe or too hard, change it or skip it.
+## 7. Prohibited conduct
 
-## 7. Apple Health
+You agree not to use the App to:
 
-- Connecting Apple Health is optional and controlled by Apple’s permission settings.
-- Our [Privacy Policy](/privacy-policy) explains how we use Apple Health data.
+- Violate any law, infringe intellectual property, or breach privacy rights;
+- Upload malicious code, reverse-engineer the App, or attempt to interfere with the App’s operation;
+- Use the App to stalk, harass, or threaten others;
+- Use automated systems to scrape or harvest data from the App without our prior written consent.
 
-## 8. Your content
+We reserve the right to remove content and suspend users for prohibited conduct.
 
-- You own the content you add, such as your workout logs, body weight entries, profile photo and messages to us.
-- You give Loopday a limited, worldwide, non-exclusive license to store, process and display that content only as needed to provide and improve the service.
-- If you share a workout summary outside the App, you choose where it goes and who sees it.
+## 8. Third-party services and links
 
-## 9. Acceptable use
+- The App may link to third-party services, including payment processors, analytics providers, and integration partners. Those services have their own terms and privacy policies.
+- We are not responsible for third-party practices. You should read third-party terms and privacy policies before enabling integrations.
 
-You agree not to:
+## 9. Intellectual property
 
-- Break any law or infringe anyone else’s rights.
-- Copy, modify, reverse engineer or try to extract the source code of the App, except where the law allows it.
-- Interfere with, overload or try to gain unauthorised access to the App or our systems.
-- Use bots, scrapers or other automated means to access the App or collect data from it.
-- Resell, sublicense or commercially exploit the App or its content without our written permission.
+- Loopday and its licensors retain all rights, title, and interest in and to the App, trademarks, logos, and underlying software (subject to your limited rights to use the App).
+- You may not copy, modify, distribute, or create derivative works from the App without our prior written permission.
 
-We may suspend or close accounts that break these rules.
+## 10. Disclaimers
 
-## 10. Third-party services
+- The App is provided "as is" and "as available". To the fullest extent permitted by law, Loopday disclaims all warranties, express or implied, including fitness for a particular purpose and non-infringement.
+- We do not guarantee that the App will be uninterrupted, error-free, or free from security breaches.
 
-The App works with services run by others, such as Apple, Google and our service providers. Their own terms and privacy policies apply, and we are not responsible for them.
+## 11. Limitation of liability
 
-## 11. Our intellectual property
+- To the maximum extent permitted by applicable law, Loopday and its affiliates are not liable for indirect, incidental, special, consequential, or punitive damages, including lost profits, data loss, or business interruption.
+- Our total aggregate liability for direct damages arising from or related to these Terms will not exceed the amount you paid to Loopday in the 12 months preceding the claim (or, if none, INR 2,000). This limitation applies even if we were advised of the possibility of such damages.
 
-Loopday and its licensors own the App, its design, exercise content, videos, trademarks and software. We give you a personal, non-transferable, non-exclusive license to use the App on Apple devices you own or control, for your own non-commercial use, under these Terms and Apple’s Usage Rules.
+## 12. Indemnification
 
-## 12. Disclaimers
+You agree to indemnify and hold Loopday harmless from any claim, loss, liability, or demand arising from your violation of these Terms or your misuse of the App.
 
-The App is provided “as is” and “as available”. To the fullest extent the law allows, we disclaim all warranties, express or implied, including fitness for a particular purpose and non-infringement. We do not promise that the App will always be available, error-free or secure, or that you will reach any particular fitness result.
+## 13. Termination
 
-## 13. Limitation of liability
+- We may suspend or terminate your access at our discretion for breach of these Terms or for any lawful reason.
+- Upon termination, your right to use the App ends. We may retain copies of your content and data as required to comply with legal obligations or as described in our Privacy Policy.
 
-To the fullest extent the law allows, Loopday and its affiliates are not liable for indirect, incidental, special, consequential or punitive damages, or for lost profits, data or goodwill. Our total liability for any claim relating to the App or these Terms is limited to the amount you paid for Loopday in the 12 months before the claim, or INR 2,000 if you paid nothing. Nothing in these Terms limits liability that cannot be limited by law, including for death or personal injury caused by negligence.
+## 14. Governing law and dispute resolution
 
-## 14. Indemnity
+- These Terms are governed by the laws of India without regard to conflict-of-law principles.
+- For disputes we will first attempt good-faith negotiation. If unresolved, disputes will be subject to the exclusive jurisdiction of the courts of Surat, Gujarat, India.
 
-You agree to compensate Loopday for losses and claims arising from your breach of these Terms or misuse of the App, to the extent the law allows.
+## 15. Changes to these Terms
 
-## 15. Ending these Terms
+We may update these Terms from time to time. Material changes will be communicated via the App and the effective date at the top of this page will be updated. Continued use after changes constitutes acceptance.
 
-- You can stop using Loopday and delete your account at any time.
-- We may suspend or end your access if you breach these Terms, if we must for legal reasons or if we stop offering the App. Where reasonable, we will tell you first.
-- Sections that by their nature should continue, such as ownership, disclaimers, limits of liability and governing law, continue after these Terms end.
+## 16. Contact
 
-## 16. Apple App Store terms
-
-If you downloaded the App from the App Store:
-
-- These Terms are between you and Loopday, not Apple. Apple is not responsible for the App or its content.
-- Apple has no obligation to provide maintenance or support for the App.
-- If the App fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price, if any. To the extent the law allows, Apple has no other warranty obligation for the App.
-- Apple is not responsible for any claims relating to the App or your use of it, including product liability claims, claims that the App fails to meet legal or regulatory requirements, and consumer protection or privacy claims.
-- If anyone claims that the App infringes their intellectual property rights, Loopday, not Apple, is responsible for dealing with that claim.
-- You confirm that you are not located in a country subject to a U.S. Government embargo or listed as a “terrorist supporting” country, and that you are not on any U.S. Government list of prohibited or restricted parties.
-- Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.
-
-## 17. Governing law and disputes
-
-These Terms are governed by the laws of India. We will first try to resolve any dispute with you informally. If we cannot, the courts of Surat, Gujarat, India have exclusive jurisdiction, unless the consumer protection laws of your country give you the right to bring a claim where you live.
-
-## 18. Changes to these Terms
-
-We may update these Terms from time to time. If we make material changes, we will tell you in the App or by email and update the effective date above. If you keep using Loopday after changes take effect, you accept the updated Terms.
-
-## 19. Contact
+For questions about these Terms or to contact our DPO:
 
 - **Email:** hello@onloopday.com
-- **Registered office:** Loopday Labs Private Limited, S 916, Rajtilak Apartment, near Panas Gam, City Light, Surat, Gujarat 395007, India
+- **Data Protection Officer:** Anubhav Girdhar
+- **Registered office:** S 916, Rajtilak appartment, near panas gam, citylight, surat, GJ, India 395007
