@@ -382,6 +382,9 @@ PRICING_JS = """<script>
 
 FAQ = [
     ("Using Loopday", [
+        ("Is it Loopday or Loop Day?",
+         "Loopday, one word. If you searched for the Loop Day workout app, you're in the right place: Loopday is the iPhone app "
+         "that plans your week and reshapes today's workout around your time, place and energy."),
         ("What equipment do I need?",
          "Whatever you have. Choose the gym or home in your plan, and change it for any single day in Adjust today."),
         ("Is Loopday good for beginners?",
