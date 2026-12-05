@@ -1,6 +1,6 @@
-**Effective date:** November 11, 2025
+**Effective date:** December 5, 2026
 
-These Terms of Service ("Terms") govern your access to and use of the Loopday mobile application (the "App"), services, and related websites provided by Loopday Labs Private Limited ("Loopday", "we", "us", or "our"). By downloading, accessing, or using the App or our services, you agree to be bound by these Terms. If you do not agree, do not use the App.
+These Terms of Service ("Terms") govern your access to and use of the Loopday iPhone app (the "App"), services, and related websites provided by Loopday Labs Private Limited ("Loopday", "we", "us", or "our"). By downloading, accessing, or using the App or our services, you agree to be bound by these Terms. If you do not agree, do not use the App.
 
 ## 1. Who can use the App
 
@@ -9,13 +9,14 @@ These Terms of Service ("Terms") govern your access to and use of the Loopday mo
 
 ## 2. The service — what Loopday provides
 
-Loopday is a consistency-first gym workout tracker focusing on quick logging, weekly loops, streaks, and light accountability (Pacts). The App provides features including but not limited to:
+Loopday is a personalized workout app. It plans your training week around your goal, schedule and equipment, reshapes today's workout when your time, place or energy changes, and guides you through every set. The App provides features including but not limited to:
 
 - Account creation and management;
-- Workout logging, templates, and quick-mode entries;
-- Weekly Loop goals, streak tracking, and summaries;
-- Pacts (optional accountability features with invited friends);
-- Integrations with Apple Health and Google Fit (opt-in) and optional third-party analytics (as described in our Privacy Policy).
+- A personalized weekly plan and guided workouts with set-by-set logging;
+- Changing today's workout to fit your time, place, equipment or energy;
+- An AI coach you can chat with to ask questions and change your plan;
+- Progress tracking;
+- Integration with Apple Health (opt-in), as described in our Privacy Policy.
 
 ## 3. Accounts, registration, and security
 
@@ -25,20 +26,19 @@ Loopday is a consistency-first gym workout tracker focusing on quick logging, we
 
 ## 4. Subscriptions, payments, refunds
 
-- Some features may require payment or a subscription. Payment processing is handled by third-party processors (Apple/Google IAP or Stripe).
-- Subscriptions auto-renew unless cancelled according to the platform's subscription management flow (Apple App Store or Google Play).
+- Some features may require payment or a subscription. Subscriptions are purchased and billed through Apple's App Store.
+- Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current period in your Apple account settings. Deleting the App or your account does not cancel a subscription.
 - Refunds are handled according to the payment provider's policies and applicable law. Contact hello@onloopday.com for billing queries; we will assist but may be limited by platform rules.
 
 ## 5. Health & fitness data and medical disclaimer
 
-- The App may connect to Apple Health or Google Fit only with your explicit consent and system-level permission. Health and fitness data are treated as sensitive — see our Privacy Policy for details.
-- Loopday is a tracking and habit tool. It is not medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before starting or changing an exercise program, especially if you have pre-existing health conditions.
+- The App may connect to Apple Health only with your explicit consent and system-level permission. Health and fitness data are treated as sensitive — see our Privacy Policy for details.
+- Loopday's workouts and AI coach provide general fitness guidance. They are not medical advice, diagnosis, or treatment, and AI-generated replies can be wrong. Stop exercising and seek medical help if you feel pain, dizziness or shortness of breath. Always consult a qualified healthcare professional before starting or changing an exercise program, especially if you have pre-existing health conditions.
 
-## 6. User content, sharing, and pacts
+## 6. User content and sharing
 
-- You retain ownership of content you create (workout logs, images, captions). By sharing or inviting others (Pacts), you grant Loopday a non-exclusive, worldwide license to store, display, and transmit that content as needed to provide the service.
+- You retain ownership of content you create (workout logs, coach messages, images). You grant Loopday a non-exclusive, worldwide license to store, process, display, and transmit that content as needed to provide the service, including processing by the AI providers described in our Privacy Policy.
 - You are responsible for content you share. Do not upload content that violates others' privacy or intellectual property rights.
-- Pacts and shared summaries are visible to invited participants. Respect other users' privacy and obtain consent before posting personally identifying information.
 
 ## 7. Prohibited conduct
 
